@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "XHZ4M254HB.com.rhys.Meanwhile"
+        ],
+        "components": [
+          {
+            "/": "/invite/*",
+            "comment": "Opens a validated Meanwhile invitation in the iOS app."
+          }
+        ]
+      }
+    ]
+  }
+}
