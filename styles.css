@@ -1,0 +1,45 @@
+:root {
+  color-scheme: light dark;
+  --coral: #e87863;
+  --plum: #573259;
+  --muted: #716878;
+  --card: color-mix(in srgb, Canvas 92%, var(--coral) 8%);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: Canvas;
+  color: CanvasText;
+  font: 17px/1.62 ui-rounded, -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+}
+.shell {
+  width: min(760px, calc(100% - 40px));
+  margin-inline: auto;
+  padding: clamp(64px, 14vh, 140px) 0 56px;
+}
+h1, h2 { font-family: ui-serif, Georgia, serif; line-height: 1.15; }
+h1 { margin: 0 0 10px; font-size: clamp(3rem, 10vw, 5.5rem); }
+h2 { margin: 0 0 8px; font-size: 1.45rem; }
+p { margin: 8px 0 0; }
+.eyebrow {
+  color: var(--coral);
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+.lede {
+  max-width: 630px;
+  font-size: 1.2rem;
+  color: color-mix(in srgb, CanvasText 72%, transparent);
+}
+.card {
+  margin: 32px 0;
+  padding: 24px;
+  border: 1px solid color-mix(in srgb, CanvasText 12%, transparent);
+  border-radius: 22px;
+  background: var(--card);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --muted: #b7acbb; --card: color-mix(in srgb, Canvas 88%, var(--plum) 12%); }
+}
